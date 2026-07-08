@@ -11,7 +11,7 @@ library(corrplot)
 library(gridExtra)
 library(readr)
 
-basered <- read_csv("LUZ/PICE/base_ACM_a.csv")
+basered <- read_csv("base_ACM_a.csv")
 DatosInicial <- subset(basered, select = c("genero", 
                                            "provincia_naci", 
                                            "Nivel_estudios_padre", 
